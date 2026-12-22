@@ -38,16 +38,18 @@
 ![Karpenter & KEDA](https://img.shields.io/badge/Karpenter_%26_KEDA-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![ArgoCD](https://img.shields.io/badge/ArgoCD-EF7B4D?style=flat-square&logo=argo&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
 ![Gitea](https://img.shields.io/badge/Gitea-609926?style=flat-square&logo=gitea&logoColor=white)
 ![Nginx Ingress](https://img.shields.io/badge/Nginx_Ingress-009639?style=flat-square&logo=nginx&logoColor=white)
 ![cert-manager](https://img.shields.io/badge/cert--manager-326CE5?style=flat-square&logo=letsencrypt&logoColor=white)
 
 ### Network, Security & Monitoring
 ![Azure Firewall & NSG](https://img.shields.io/badge/Azure_Firewall_%26_NSG-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
-![GCP Cloud Armor](https://img.shields.io/badge/GCP_Cloud_Armor-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
 ![SoftEther VPN](https://img.shields.io/badge/SoftEther_VPN-00599C?style=flat-square&logo=wireguard&logoColor=white)
 ![Azure Monitor](https://img.shields.io/badge/Azure_Monitor-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
 ![Cloud Monitoring](https://img.shields.io/badge/Cloud_Monitoring-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
+![CloudWatch](https://img.shields.io/badge/CloudWatch-FF4F8B?style=flat-square&logo=amazoncloudwatch&logoColor=white)
+![Athena](https://img.shields.io/badge/Athena-8C4FFF?style=flat-square&logo=amazonaws&logoColor=white)
 ![Nagios](https://img.shields.io/badge/Nagios-000000?style=flat-square&logo=nagios&logoColor=white)
 ![Prometheus & Grafana](https://img.shields.io/badge/Prometheus_%26_Grafana-E6522C?style=flat-square&logo=prometheus&logoColor=white)
 ![OpenTelemetry](https://img.shields.io/badge/OpenTelemetry-000000?style=flat-square&logo=opentelemetry&logoColor=white)
@@ -58,6 +60,7 @@
 ![Apache & Tomcat](https://img.shields.io/badge/Apache_%26_Tomcat-F8DC75?style=flat-square&logo=apachetomcat&logoColor=black)
 ![PowerShell & Shell](https://img.shields.io/badge/PowerShell_%26_Shell-5391FE?style=flat-square&logo=powershell&logoColor=white)
 ![Azure CLI](https://img.shields.io/badge/Azure_CLI-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
+![Terraform](https://img.shields.io/badge/Terraform-844FBA?style=flat-square&logo=terraform&logoColor=white)
 ![Git & GitHub](https://img.shields.io/badge/Git_%26_GitHub-F05032?style=flat-square&logo=git&logoColor=white)
 
 <details>
@@ -66,11 +69,11 @@
 
 | 기술 분야 | 숙련도 · 기간 | 핵심 실무 및 프로젝트 적용 내역 |
 | :--- | :---: | :--- |
-| **MS&nbsp;Azure** | **상**&nbsp;(33개월) | • VM · NSG · Application Gateway · Monitor 운영 및 AWS·NCP → Azure 이관<br>• Azure Dedicated Host 도입으로 월 25% 비용 절감 및 클라우드 보안 점검 |
-| **네트워크&nbsp;접근&nbsp;보안** | **상**&nbsp;(33개월) | • NSG · 방화벽 정책 · 접근 제어 관리 및 오픈소스 VPN 경유 구성<br>• Application Gateway(L7) 비정상 접속 자동 차단 및 패킷·침해사고 분석 |
-| **AWS&nbsp;·&nbsp;NCP** | **중**&nbsp;(33개월) | • 라이브 게임 서버 인프라 운영 및 Azure 환경으로의 단계적 무장애 이관<br>• Amazon EKS 기반 3-Tier 서비스 구축·운영 (VPC·RDS Multi-AZ·WAF·IRSA·CodeBuild를 스크립트로 재현) |
+| **MS&nbsp;Azure** | **상**&nbsp;(32개월) | • VM · NSG · Application Gateway · Monitor 운영 및 AWS·NCP → Azure 이관<br>• Azure Dedicated Host 도입으로 월 25% 비용 절감 및 클라우드 보안 점검 |
+| **네트워크&nbsp;접근&nbsp;보안** | **상**&nbsp;(29개월) | • NSG · 방화벽 정책 · 접근 제어 관리 및 오픈소스 VPN 경유 구성<br>• Application Gateway(L7) 비정상 접속 자동 차단 및 패킷·침해사고 분석 |
+| **AWS&nbsp;·&nbsp;NCP** | **중**&nbsp;(29개월) | • 라이브 게임 서버 인프라 운영 및 Azure 환경으로의 단계적 무장애 이관<br>• Amazon EKS 기반 3-Tier 서비스 구축·운영 (VPC·RDS Multi-AZ·WAF·IRSA·CodeBuild를 스크립트로 재현) |
 | **VMware&nbsp;·&nbsp;Proxmox** | **중**&nbsp;(29개월) | • 사내 가상화 서버 23대 운영 관리 및 Proxmox 기반 개발·테스트 환경 구축 |
-| **GCP&nbsp;·&nbsp;Kubernetes** | **중**&nbsp;(집중&nbsp;과정) | • GCP 3-Tier 고가용성 아키텍처 구축, 멀티클라우드 사이버 복구(DR) 기획 중<br>• 홈랩 Kubernetes + Gitea + ArgoCD 기반 GitOps 자동 배포 파이프라인 구축 |
+| **GCP&nbsp;·&nbsp;Kubernetes** | **중**&nbsp;(집중&nbsp;과정) | • GCP 3-Tier 고가용성 아키텍처 구축, AWS–GCP 멀티클라우드 DR 최종 프로젝트(VetCore) 완료<br>• 홈랩 Kubernetes + Gitea + ArgoCD 기반 GitOps 자동 배포 파이프라인 구축 |
 
 </details>
 
@@ -96,10 +99,21 @@
 
 </details>
 
-### 2. 멀티클라우드 사이버 복구(DR) 프로젝트 (`nova-final`) · 🧪 기획 단계
-- **Repository**: [github.com/qorgh529/nova-final](https://github.com/qorgh529/nova-final) · [bespin-nova-final-team3/was](https://github.com/bespin-nova-final-team3/was)
-- **개요**: 주 클라우드(GCP)가 공급망 공격으로 장악된 상황을 가정하고, 분리된 AWS 환경의 불변 백업으로 핵심 서비스를 복구하는 멀티클라우드 DR 아이디어
-- **담당 역할**: GCP 3-Tier 인프라 WAS 구성(Tomcat MIG, 골든 이미지, Auto Scaling·헬스 체크) 및 아키텍처 설계·핸드오프 문서화
+### 2. VetCore: AWS–GCP 멀티클라우드 DR (최종 프로젝트)
+- **Repository**: [core-app](https://github.com/qorgh529/core-app) · [core-infra](https://github.com/qorgh529/core-infra) · [core-gitops](https://github.com/qorgh529/core-gitops) (팀 원본: [bespin-CORE](https://github.com/bespin-CORE))
+- **기간 및 규모**: `2026.11–2026.12` · 5인 팀 프로젝트 (**담당: CI/CD · GitOps · 모니터링 · 로그 · 알림**, 비용 관리는 공동)
+- **개요**: 희귀질환 반려동물 진료 예약 플랫폼
+
+<details>
+<summary><b>🔍 담당 구현 및 팀 결과 보기 (Click)</b></summary>
+
+- **CI/CD · GitOps**: GitHub Actions에서 한 번 빌드한 이미지를 ECR과 Artifact Registry에 같은 커밋 태그로 push하고, 태그 PR과 Argo CD로 배포
+- **인증**: OIDC·WIF 인증으로 장기 키 제거
+- **모니터링 · 알림**: Grafana 대시보드 6개와 알림 규칙 11개, Slack 4채널 구성, 알림 시험 18건 통과
+- **로그**: Athena 저장 쿼리 6종, 스캔 1GB 상한
+- **팀 결과**: 목표 1,200 RPS 부하 테스트 에러율 0% · RTO 33분 20초 · RPO 0.1초 미만
+
+</details>
 
 ### 3. GCP 3-Tier 구축 프로젝트 NOVA (PROFIT 동물병원 Lift & Shift)
 - **Repository**: [github.com/bespin-nova/WAS](https://github.com/bespin-nova/WAS) · [github.com/bespin-nova/WEB](https://github.com/bespin-nova/WEB)
@@ -143,14 +157,14 @@
 | 기간 | 회사&nbsp;·&nbsp;직무 | 주요 수행 업무 및 성과 |
 | :---: | :--- | :--- |
 | `2025.12–2026.03` | **(주)유성씨앤아이**<br><sub>네트워크&nbsp;엔지니어&nbsp;·&nbsp;경력</sub> | • 공공 클라우드(정부24 통합창구) 네트워크 아키텍처 수립·프로비저닝·모니터링<br>• MSP 및 대외기관 협업을 통한 실시간 장애 대응 |
-| `2025.02–2025.05` | **오엠티아이코리아(주)**<br><sub>인프라·보안&nbsp;·&nbsp;인턴</sub> | • 사내 인프라 및 Azure 클라우드 보안 점검 수행<br>• MSSQL 로그인 실패 로그 모니터링을 통한 비정상 접근 탐지 |
+| `2025.02–2025.04` | **오엠티아이코리아(주)**<br><sub>인프라·보안&nbsp;·&nbsp;인턴</sub> | • 사내 인프라 및 Azure 클라우드 보안 점검 수행<br>• MSSQL 로그인 실패 로그 모니터링을 통한 비정상 접근 탐지 |
 | `2022.02–2024.06` | **(주)무브인터렉티브**<br><sub>시스템·클라우드&nbsp;엔지니어&nbsp;·&nbsp;경력</sub> | • 5개 라이브 게임 서버 AWS·NCP → Azure 무장애 이관 및 ADH 도입 월 25% 비용 절감<br>• L7 비정상 접속 자동 차단 구축 및 사내 가상화 서버(23대)·헬프데스크 운영 |
 
 ### Education & Training
 
 | 기간 | 교육기관&nbsp;·&nbsp;과정 | 주요 학습 및 수행 내용 |
 | :---: | :--- | :--- |
-| `2026.06–2026.12` | **베스핀글로벌**<br><sub>멀티클라우드&nbsp;부트캠프&nbsp;5회차&nbsp;(1,000h)</sub> | • AWS · Azure · GCP · NCP 멀티클라우드 인프라 구축 및 운영<br>• GCP 3-Tier 아키텍처 구축 팀 프로젝트, Amazon EKS 3-Tier 개인 프로젝트 수행, 멀티클라우드 사이버 복구(DR) 팀 프로젝트 기획 중 |
+| `2026.06–2026.12` | **베스핀글로벌**<br><sub>멀티클라우드&nbsp;부트캠프&nbsp;5회차&nbsp;(1,000h)</sub> | • AWS · Azure · GCP · NCP 멀티클라우드 인프라 구축 및 운영<br>• GCP 3-Tier 아키텍처 구축 팀 프로젝트, Amazon EKS 3-Tier 개인 프로젝트 수행, AWS–GCP 멀티클라우드 DR 최종 팀 프로젝트(VetCore) 완료 |
 | `2020.03–2020.09` | **코리아AI아카데미**<br><sub>정보시스템&nbsp;보안&nbsp;운영·사고분석&nbsp;(868h)</sub> | • Linux/Windows 서버 운영 및 네트워크(VLAN·라우팅·Wireshark 패킷 분석)<br>• 모의해킹·취약점·침해사고 분석 및 보안 솔루션(Firewall·VPN) 운영 |
 | `2016.03–2020.02` | **인하공업전문대학**<br><sub>금속재료과&nbsp;·&nbsp;전문학사&nbsp;졸업</sub> | • 금속재료 전공 |
 
