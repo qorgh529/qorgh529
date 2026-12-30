@@ -132,8 +132,9 @@
 
 ### 4. 홈랩 Kubernetes & ArgoCD GitOps 파이프라인 (`homelab-k8s`)
 - **Repository**: [github.com/qorgh529/homelab-k8s](https://github.com/qorgh529/homelab-k8s)
-- **기간 및 규모**: `2026.04–진행중` · 1인 개인 구축 프로젝트
-- **아키텍처 흐름**: `사용자 → 라우터(80/443 포트포워딩) → Nginx Ingress Controller (cert-manager Let's Encrypt TLS) → hub / web-portal(FastAPI · PostgreSQL PVC · Redis) / gitea / argocd`
+- **기간 및 규모**: `2026.04 시작` (현재 운영 종료) · 1인 개인 구축 프로젝트
+- **환경**: Docker Desktop 내장 Kubernetes (웹 포털 코드는 AI 도움을 받아 작성)
+- **아키텍처 흐름**: `사용자 → 라우터(80/443 포트포워딩) → Nginx Ingress Controller (cert-manager Let's Encrypt TLS) → hub / web-portal(FastAPI · PostgreSQL PVC) / gitea / argocd`
 
 <details>
 <summary><b>🔍 핵심 구현 및 주요 트러블슈팅(18건 중 대표 사례) 보기 (Click)</b></summary>
@@ -142,8 +143,8 @@
 - **보안 및 이상 감지 알림**: 로그인 API 분당 5회 Rate Limit 적용으로 브루트포스 방어, APScheduler 기반 Pod 상태(1분 주기)·인증서 만료(24시간 주기) 감시 및 Discord/Gmail 알림 연동
 - **주요 트러블슈팅**:
   1. **헤어핀 NAT 환경에서 cert-manager 인증서 발급 실패**: 내부 클러스터에서 외부 도메인 접근 시 루프백 실패 원인을 분석하여 **CoreDNS에 내부 도메인을 등록**해 HTTP-01 챌린지 해결
-  2. **Gitea 컨테이너 레지스트리 Push 시 HTTP 413 오류**: Nginx Ingress 기본 요청 크기 제한을 확인하고 `proxy-body-size: "0"` 어노테이션을 적용해 대용량 이미지 Push 해결
-  3. **PostgreSQL Pod 재시작 시 데이터 유실**: 컨테이너 임시 볼륨 문제를 `PersistentVolumeClaim(PVC)` 마운트로 전환하여 영속성 확보
+  2. **Backend Pod CrashLoopBackOff**: DB 연결을 기다리는 동안 liveness probe가 먼저 실패하는 것을 확인하고, `initialDelaySeconds: 60` · `failureThreshold: 5`로 조정해 해결
+  3. **Ingress host+path 충돌**: 기존 Ingress가 `/` 경로를 점유해 새 Ingress 생성이 거부되는 것을 확인하고, 포털을 `/portal` 경로로 먼저 옮겨 해결
 
 </details>
 
