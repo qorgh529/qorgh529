@@ -70,10 +70,10 @@
 
 | 기술 분야 | 숙련도 · 기간 | 핵심 실무 및 프로젝트 적용 내역 |
 | :--- | :---: | :--- |
-| **MS&nbsp;Azure** | **상**&nbsp;(32개월) | • VM · NSG · Application Gateway · Monitor 운영 및 AWS·NCP → Azure 이관<br>• Azure Dedicated Host 도입으로 월 25% 비용 절감 및 클라우드 보안 점검 |
-| **네트워크&nbsp;접근&nbsp;보안** | **상**&nbsp;(29개월) | • NSG · 방화벽 정책 · 접근 제어 관리 및 오픈소스 VPN 경유 구성<br>• Application Gateway(L7) 비정상 접속 자동 차단 및 패킷·침해사고 분석 |
-| **AWS&nbsp;·&nbsp;NCP** | **중**&nbsp;(29개월) | • 라이브 게임 서버 인프라 운영 및 Azure 환경으로의 단계적 무장애 이관<br>• Amazon EKS 기반 3-Tier 서비스 구축·운영 (VPC·RDS Multi-AZ·WAF·IRSA·CodeBuild를 스크립트로 재현) |
-| **VMware&nbsp;·&nbsp;Proxmox** | **중**&nbsp;(29개월) | • 사내 가상화 서버 23대 운영 관리 및 Proxmox 기반 개발·테스트 환경 구축 |
+| **MS&nbsp;Azure** | **상**&nbsp;(30개월) | • VM · NSG · Application Gateway · Monitor 운영 및 AWS·NCP → Azure 이관<br>• Azure Dedicated Host 도입으로 월 25% 비용 절감 및 클라우드 보안 점검 |
+| **네트워크&nbsp;접근&nbsp;보안** | **상**&nbsp;(28개월) | • NSG · 방화벽 정책 · 접근 제어 관리 및 오픈소스 VPN 경유 구성<br>• Application Gateway(L7) 비정상 접속 자동 차단 및 패킷·침해사고 분석 |
+| **AWS&nbsp;·&nbsp;NCP** | **중**&nbsp;(28개월) | • 라이브 게임 서버 인프라 운영 및 Azure 환경으로의 단계적 무장애 이관<br>• Amazon EKS 기반 3-Tier 서비스 구축·운영 (VPC·RDS Multi-AZ·WAF·IRSA·CodeBuild를 스크립트로 재현) |
+| **VMware&nbsp;·&nbsp;Proxmox** | **중**&nbsp;(28개월) | • 사내 가상화 서버 23대 운영 관리 및 Proxmox 기반 개발·테스트 환경 구축 |
 | **GCP&nbsp;·&nbsp;Kubernetes** | **중**&nbsp;(집중&nbsp;과정) | • GCP 3-Tier 고가용성 아키텍처 구축, AWS–GCP 멀티클라우드 DR 최종 프로젝트(VetCore) 완료<br>• 홈랩 Kubernetes + Gitea + ArgoCD 기반 GitOps 자동 배포 파이프라인 구축 |
 
 </details>
